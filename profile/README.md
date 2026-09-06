@@ -16,6 +16,8 @@ To claim it:
 You can also begin at the [Contabo discount page](https://www.couponcodes.workers.dev/contabo/), then follow the link to the official Contabo offer. Always confirm the price on Contabo’s own checkout page because promotions, locations, taxes, and inventory can change.
 
 > **Current deal:** Cloud VPS Core 4 from $5.28/month for the first 24 months on the base offer. U.S. locations may show a higher price because Contabo applies a location fee.
+<img width="2042" height="294" alt="vaild" src="https://github.com/user-attachments/assets/351e3d4d-ea16-4561-9f18-1cf7ff25bdfb" />
+
 
 ## Contabo Cloud VPS Core 4 Deal at a Glance
 
