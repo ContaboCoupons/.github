@@ -3,8 +3,8 @@ There is no working Contabo coupon code to paste at checkout. There is no offici
 The official discount is a **contract-term discount** that applies automatically when you choose a longer term in the configurator.
 
 - [Cloud VPS 4](https://contabo.com/en/vps/cloud-vps-core-4/): **SAVE 5% on 12 months, SAVE 10% on 24 months**
-- [Cloud VPS 6](https://contabo.com/en/vps/cloud-vps-core-6/): **SAVE 10% on 12 months, SAVE 15% on 24 months**
-- [Cloud VPS 8](https://contabo.com/en/vps/cloud-vps-core-8/): **SAVE 15% on 12 months, SAVE 20% on 24 months**
+- [Cloud VPS 6](https://contabo.com/en-us/vps/cloud-vps-core-6/): **SAVE 10% on 12 months, SAVE 15% on 24 months**
+- [Cloud VPS 8](https://contabo.com/en/vps/cloud-vps-core-8/): **SAVE 14% on 12 months, SAVE 18% on 24 months**
 
 If a site tells you to paste SAVE25, WELCOME15, or any other code at Contabo checkout, that code does not work. Contabo has no field for it.
 
@@ -14,9 +14,9 @@ Use only `contabo.com` links. Any other domain claiming a Contabo code is not of
 
 The [Cloud VPS 4](https://contabo.com/en/vps/cloud-vps-core-4/) configurator shows the SAVE labels directly: €2.00 setup fee, SAVE 5%, No Setup Fee, SAVE 10%, No Setup Fee.
 
-The [Cloud VPS 6](https://contabo.com/en/vps/cloud-vps-core-6/) configurator shows No Setup Fee, SAVE 10%, No Setup Fee, SAVE 15%.
+The [Cloud VPS 6](https://contabo.com/en-us/vps/cloud-vps-core-6/) configurator shows No Setup Fee, SAVE 10%, No Setup Fee, SAVE 15%.
 
-The [Cloud VPS 8](https://contabo.com/en/vps/cloud-vps-core-8/) configurator shows No Setup Fee, SAVE 15%, No Setup Fee, SAVE 20%.
+The [Cloud VPS 8](https://contabo.com/en/vps/cloud-vps-core-8/) configurator shows No Setup Fee, SAVE 14%, No Setup Fee, SAVE 18%.
 
 ## Core VPS: Corrected Prices for Dec 9, 2026
 
