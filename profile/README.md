@@ -11,6 +11,8 @@ The official discount is a **contract-term discount** that applies automatically
 
 If a site tells you to paste SAVE25, WELCOME15, or any other code at Contabo checkout, that code does not work. Contabo has no field for it.
 
+**Affiliate disclosure:** I may earn a commission if you buy through links in this README, at no extra cost to you.
+
 ## All Official Discount Links
 
 Use only `contabo.com` links. Any other domain claiming a Contabo code is not official.
