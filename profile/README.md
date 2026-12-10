@@ -1,4 +1,4 @@
-<img width="2172" height="724" alt="hostinger" src="https://github.com/user-attachments/assets/b392d9e6-fb3c-479d-a8d1-b384ee7d5916" />
+<p><a href="https://bloggingstart.com/hosting" target="_blank" rel="noopener noreferrer"><img width="2172" height="724" alt="hostinger" src="https://github.com/user-attachments/assets/b392d9e6-fb3c-479d-a8d1-b384ee7d5916"></a><br></p>
 
 
 There is no working Contabo coupon code to paste at checkout. There is no official coupon field.
